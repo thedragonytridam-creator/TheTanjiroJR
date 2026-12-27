@@ -1,0 +1,6 @@
+{
+  "name": "KisanSathi",
+  "description": "Free mobile-friendly AI farming companion for Indian farmers. Ask crop doubts by text, photo, or voice, share images from Chrome or any app, and check live seed market prices in Hindi, English, or Hinglish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
